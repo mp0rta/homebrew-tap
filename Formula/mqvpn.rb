@@ -1,9 +1,9 @@
 class Mqvpn < Formula
   desc "Multipath VPN using MASQUE CONNECT-IP (RFC 9484) and Multipath QUIC"
   homepage "https://github.com/mp0rta/mqvpn"
-  version "0.20.0"
+  version "0.21.0"
   url "https://github.com/mp0rta/mqvpn/releases/download/v#{version}/mqvpn_#{version}_darwin_arm64.tar.gz"
-  sha256 "435668cede2b644e80c867722f0193d5dd24cb8cc22247d286984e59eadff583"
+  sha256 "b436ee67aee3663197d262944b011312150c00cec89c437d58aec55738894ed6"
   license "Apache-2.0"
 
   depends_on :macos
